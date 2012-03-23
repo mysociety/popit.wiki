@@ -1,5 +1,5 @@
 Welcome to the popit wiki!
 
-# Technical Specifications
+## Technical Specifications
 
-* [[HandlingMultipleInstances]]
+* [[Handling-Multiple-Instances]]
