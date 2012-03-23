@@ -16,11 +16,17 @@ Please excuse the sloppy JSON:
       result: {
         id: ‘12345’,
         _type: ‘person’,
+        names: [
+          { type: 'name', value: 'Jed Bartlet', is_main: true, }, 
+          { type: 'name', value: 'Josiah Edward "Jed" Bartlet', is_main: false, }, 
+        ],
+        profile: {
+          date_of_birth: '...',
+        },
         contacts: [
           { type: ‘mobile’, value: ‘01234 567 890’, comment: ‘blah blah’ },
           …
         ],
-      … other fields here, like dob etc …
       },
       additional_urls: {
         edit: ‘http://foobar.popitdomain.org/person/12345/edit’,
