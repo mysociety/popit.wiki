@@ -32,3 +32,9 @@ Note that Mongoose does not know about old schemas that it had, so if there are 
 MongoDB creates new database when you first connect to them, as it does collections. To check if a database exists or not I believe that checking if it is in the output of the `listDatabases` command is the best approach.
 
 For our purposes it is probably best to maintain a database of existing database - this allows us to map an instance key to the database, as well as map domains to the instance and to manage instances that have been suspended or archived. This database can also be used to create info pages on each instance so that they can be findable through a central register.
+
+## Database locking
+
+> At the moment locking is process level, rather than database or collection. Meaning that if you get a large update that would have to move all rows into a *new* datafile for one of your DBs/collections, it'll also block all of your other small ones, including reads in some cases.
+
+Need to follow up on this and see if it would cause actual problems for our intended use, and where on the roadmap a resolution for it is.
