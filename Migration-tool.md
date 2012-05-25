@@ -1,0 +1,13 @@
+# Purpose
+
+The migration tool lets you take existing data and import it easily into PopIt. The import is done only once when you create the site. Further edits will happen through the admin interface or the [API](API-Overview). The migration tool is aimed at non-technical users who wouldn't be expected to script the import using the API.
+
+# Requirements
+
+* easy to use and easy to perceive
+* import common file types
+* offer an easy to understand workflow with clear position within the activity
+
+# Formats
+
+In the first place PopIt will only support the import of `csv` ([comma-separated values](http://en.wikipedia.org/wiki/Comma-separated_values)).
