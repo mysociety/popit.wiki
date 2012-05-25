@@ -1,4 +1,5 @@
 # Status
+
 Currently this is only a specification.
 
 # Purpose
