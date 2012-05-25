@@ -27,4 +27,4 @@ The migration tool lets you take existing data and import it easily into PopIt. 
 
 # Formats
 
-PopIt will only support the import of `csv` ([comma-separated values](http://en.wikipedia.org/wiki/Comma-separated_values)). Other formats (`json`, `xml`, ...) may follow.
+PopIt only supports the import of `csv` ([comma-separated values](http://en.wikipedia.org/wiki/Comma-separated_values)). Other formats (`json`, `xml`, ...) may follow.
