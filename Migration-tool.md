@@ -9,14 +9,14 @@ The migration tool lets you take existing data and import it easily into PopIt. 
 
 # Requirements
 
-## not technical
+## Not technical
 
 * easy to use and easy to perceive
 * import common file types
 * offer an easy to understand workflow with clear position within the activity
 * let the user define mapping between names in import file and PopIt DB
 
-## technical
+## Technical
 
 * stable importer
 * avoid conflicts
