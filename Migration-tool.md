@@ -1,7 +1,7 @@
 # dummy
 # Status
 
-Currently this is only a specification.
+There is an alpha version of the migration tool on the `migration` branch. 
 
 # Purpose
 
@@ -25,6 +25,11 @@ The migration tool lets you take existing data and import it easily into PopIt. 
 # No requirements
 
 * transaction support
+* import very complicated schemes
+
+# How to use
+
+Go to the migration page and select a file from your computer. Then use the *upload* button to get to the mapping page where you can define which columns are imported and which attribute the represent. By hitting the *start migration* button the migration process will start. This may take a while. 
 
 # Formats
 
