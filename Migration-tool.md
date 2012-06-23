@@ -29,7 +29,7 @@ The migration tool lets you take existing data and import it easily into PopIt. 
 
 # How to use
 
-Go to the migration page and select a file from your computer. Then use the *upload* button to get to the mapping page where you can define which columns are imported and which attribute the represent. By hitting the *start migration* button the migration process will start. This may take a while. 
+Go to the migration page and select a file from your computer. Then use the *upload* button to get to the mapping page where you can define which columns are imported and which attribute the represent. By hitting the *start migration* button the migration process will start. In case you have a few thousand lines this might take a while. Less than a thousand lines should be imported in less than a few seconds. 
 
 # Formats
 
