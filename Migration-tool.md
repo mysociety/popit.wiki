@@ -1,7 +1,8 @@
 # dummy
 # Status
 
-There is an alpha version of the migration tool on the `migration` branch. 
+The migration tool has been added to the main branch. If you want to try it out, go to http://www.gsoc12-popit.devtation.de/migration and start importing (user: test@test.co.uk, password: tJo1zBum).
+
 
 # Purpose
 
