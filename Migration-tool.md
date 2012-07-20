@@ -20,12 +20,13 @@ The migration tool lets you take existing data and import it easily into PopIt. 
 
 * stable importer
 * avoid conflicts
-* non blocking (not in the time of one http request)
+* non blocking (don't do the import in the time of one http request)
 
 # No requirements
 
 * transaction support
-* import very complicated schemes
+* import very complicated schemas
+* data integration into existing data
 
 # How to use
 
