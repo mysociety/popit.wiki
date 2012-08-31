@@ -112,6 +112,14 @@ Dates are often incomplete - for example you might only know the year that someo
 
 Often very few details are known at the start. PopIt only requires a name to create a record so it is very easy to create entries and then fill them in later when more details are known about them. This closely matches the way that data tends to be found - you don’t get all the details for one person but rather tend to get little bits of information on lots of people - for example a phone directory.
 
+
+## What about data on other sites - like Wikipedia
+
+We want to make it really easy to link out to other bits of data on the web. For both people and organisations it is easy to add links to other sites.
+
+This would also be a good way to store some other forms of information - such as an organisation's company number. Rather than storing just the number (eg `05798215`) you could store a link to the company details page which would provide much more information: http://opencorporates.com/companies/gb/05798215
+
+
 ## What are we going to do about permissions?
 
 Each instance will have at least one owner and possibly several other users. The following user levels will be available (each one building on the permissions available to the one below):
