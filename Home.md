@@ -1,9 +1,3 @@
-Welcome to the popit wiki!
+Welcome to the PopIt wiki!
 
-## Technical Specifications
-
-* [[Handling-Multiple-Instances]]
-* [[Data-Import]]
-* [[API-Overview]]
-* [[MongoDB-Notes]]
-* [[Migration-Tool]]
+There is a [complete overview][PopIt-Overview] of PopIt if you want to learn more about the project as a whole. There is also a [detailed feature description][Feature-Details].
