@@ -49,7 +49,7 @@ These pages are mostly static text and can be used to provide SEO content to the
 * A call to action at the end to either create a new site or browse existing ones.
 
 
-## About page (/info/about)
+### About page (/info/about)
 
 This is the page that we will send people to when introducing them to PopIt. Single page that provides all details to understand what PopIt is. Should be wide rather than deep. http://popit.mysociety.org/info/about currently not too shabby.
 
