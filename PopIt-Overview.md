@@ -1,4 +1,3 @@
-
 PopIt is a way to create, store and share key facts about people, especially their job titles, photo, contact details and career histories. It is being built to make it much easier to create and maintain lists of public figures like politicians, public servants and company executives.
 
 It is also a starting point for people hoping to build transparency websites - it lets you get started easily and then provides the tools you need as your project grows.
