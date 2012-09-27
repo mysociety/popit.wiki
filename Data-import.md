@@ -24,6 +24,6 @@ It is very hard to match duplicates with any certainty so the identifying fields
 
 ## External data sources
 
-People might well want to import data from external sources, like ScraperWiki (eg https://scraperwiki.com/scrapers/canada_mps_1/ ). Many of the above apply to the JSON or CSV output that these scrapers can produce. We will need to provide the user with an input that is a url to the data to make it really convenient.
+People might well want to import data from external sources, like ScraperWiki (eg https://scraperwiki.com/scrapers/canada_mps/ ). Many of the above apply to the JSON or CSV output that these scrapers can produce. We will need to provide the user with an input that is a url to the data to make it really convenient.
 
 An advanced feature would be to regularly (daily, weekly) fetch that url and apply the results - for example you could use it to maintain a list of political parties (the UK currently has 480 according to https://pefonline.electoralcommission.org.uk/Search/EntitySearch.aspx).
