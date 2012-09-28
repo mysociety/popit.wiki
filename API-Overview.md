@@ -1,3 +1,5 @@
+**This page is out of date. If you are feeling adventurous, read the [API code](https://github.com/mysociety/popit/blob/master/lib/apps/api/api_v1.js). You can also learn the API by reading the code for the [Python and PHP API clients](https://github.com/mysociety/popit#api-bindings).**
+
 ## REST API
 
 There is lots of good writing on APIs that we should refer to and ensure that we don’t make any silly mistakes.
